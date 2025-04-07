@@ -1,0 +1,14 @@
+[package]
+name = "debug-obs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = { version = "1.0.97", features = ["backtrace"] }
+futures = "0.3.31"
+http = "1.3.1"
+log = "0.4.27"
+opendal = { version = "0.53.0", features = ["services-obs", "services-s3"] }
+reqwest = "0.12.15"
+tokio = { version = "1.44.2", features = ["full"] }
+tracing-subscriber = "0.3.19"
