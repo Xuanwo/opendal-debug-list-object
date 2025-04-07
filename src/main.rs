@@ -36,7 +36,8 @@ async fn main() -> Result<()> {
     let mut lister = op.lister_with("/").recursive(true).await?;
 
     while let Some(entry) = lister.next().await.transpose()? {
-        println!("entry: {:?}", entry);
+        // Enable this line to get more debug logs from list
+        // println!("entry: {:?}", entry);
     }
 
     Ok(())
